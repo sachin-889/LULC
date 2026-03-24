@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+opencv-python-headless
+numpy
+tqdm
+matplotlib
+scikit-learn
+flask
+Flask-Login
+gunicorn
+SQLAlchemy
+psycopg2-binary
+huggingface_hub
+cloudinary
